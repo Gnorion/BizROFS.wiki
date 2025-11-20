@@ -33,3 +33,4 @@ Capturing complex domain knowledge in a structured, formal way that is understan
 Enabling the automatic checking of models against defined rules and constraints.
 ### Dynamic Adaptation: 
 Facilitating the ability to dynamically select and adapt ontologies or rules based on context or changing requirements.
+[[RDF]]
