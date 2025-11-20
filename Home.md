@@ -39,3 +39,5 @@ Facilitating the ability to dynamically select and adapt ontologies or rules bas
 [[OWL]] Web Ontology
 
 [[CL]] Common Logic
+
+[[TM]] Topic Map
