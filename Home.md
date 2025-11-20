@@ -34,5 +34,8 @@ Enabling the automatic checking of models against defined rules and constraints.
 ### Dynamic Adaptation: 
 Facilitating the ability to dynamically select and adapt ontologies or rules based on context or changing requirements.
 
-[[RDF]]
-[[OWL]]
+[[RDF]] Resource Definition
+
+[[OWL]] Web Ontology
+
+[[CL]] Common Logic
