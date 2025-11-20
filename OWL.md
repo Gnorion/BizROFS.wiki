@@ -6,3 +6,5 @@ to be compatible with the architecture of the World Wide Web in general, and the
 * OWL Lite - which supports users primarily needing a classification hierarchy and simple constraints.
 * OWL DL - which supports users who want maximum expressiveness without losing computational completeness and decidability of reasoning systems.
 * OWL Full - which is intended for users who want maximum expressiveness and the syntactic freedom of RDF without computational guarantees. 
+
+<img width="1003" height="495" alt="image" src="https://github.com/user-attachments/assets/62958e65-459d-4ee0-bb79-fe1b149da73b" />
