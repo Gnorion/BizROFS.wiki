@@ -2,3 +2,7 @@ The Web Ontology Language (OWL) is a semantic markup language for publishing and
 Wide Web. Where earlier knowledge representation languages have been used to develop tools and ontologies for specific
 user communities (particularly in the sciences and in company-specific e-commerce applications), they were not defined
 to be compatible with the architecture of the World Wide Web in general, and the Semantic Web in particular.
+
+* OWL Lite - which supports users primarily needing a classification hierarchy and simple constraints.
+* OWL DL - which supports users who want maximum expressiveness without losing computational completeness and decidability of reasoning systems.
+* OWL Full - which is intended for users who want maximum expressiveness and the syntactic freedom of RDF without computational guarantees. 
