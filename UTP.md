@@ -41,9 +41,9 @@ If we had to define a lot of different relationships between the same entities w
 
 Any constraints on which instance of the classes can be associated can also be defined in the constraint column in two ways.
 
-If the constraint is simple we can just write it in the relationships constraint column.
+1. If the constraint is simple we can just write it in the relationships constraint column (using OCL or CL).
 
-If its more complex we can defined a separate decision table and refer to it in the constraint like this:
+1. If its more complex we can defined a separate decision table and refer to it in the constraint like this:
 
 <img width="499" height="137" alt="image" src="https://github.com/user-attachments/assets/39375134-f333-48dd-aa11-c4865c77dfaf" />
 
