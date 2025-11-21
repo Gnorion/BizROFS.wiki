@@ -41,3 +41,5 @@ Facilitating the ability to dynamically select and adapt ontologies or rules bas
 [[CL]] Common Logic
 
 [[TM]] Topic Map
+
+[[UML]] UML Profile for RDF and OWL
