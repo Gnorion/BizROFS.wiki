@@ -51,3 +51,11 @@ Any constraints on which instance of the classes can be associated can also be d
 
 By using a decision table we can handle any complexity of constraint and we can add suitable messages to describe why the association is invalid.
 And because its a decision table we can us VV to check it.
+
+
+# JSON Equivalents
+## Entities
+<img width="333" height="378" alt="image" src="https://github.com/user-attachments/assets/5cb32c1c-3224-4f90-a950-240407af6f5a" />
+
+## Relationships
+<img width="631" height="264" alt="image" src="https://github.com/user-attachments/assets/07c85603-c774-4eab-9ba0-e0358e999856" />
