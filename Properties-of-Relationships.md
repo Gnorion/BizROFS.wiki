@@ -1,5 +1,5 @@
 Properties of mathematical relationships include reflexivity, symmetry, transitivity, and antisymmetry. 
-
+[[Example of Relationships and Rules]]
 Key properties of relations 
 
 Reflexive: A relation is reflexive if every element is related to itself.
